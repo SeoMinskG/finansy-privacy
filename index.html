@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Финансы — политика конфиденциальности</title>
+<style>
+  :root { color-scheme: light dark; --accent: #2f8f93; }
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  .muted { opacity: .7; font-size: 15px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  hr { border: 0; border-top: 1px solid #8884; margin: 48px 0 24px; }
+  .box { border-left: 4px solid var(--accent); padding: 8px 16px; background: #85ced122; }
+</style>
+</head>
+<body>
+
+<h1>Политика конфиденциальности приложения «Финансы»</h1>
+<p class="muted">Семейный бюджет для Android. Действует с 11 декабря 2026 года.</p>
+
+<p>«Финансы» — приложение для учёта расходов, которое можно вести вдвоём или всей семьёй.
+Здесь написано, какие данные приложение хранит, куда они отправляются и как их удалить.</p>
+
+<div class="box">
+<p><b>Коротко.</b> Рекламы и аналитики нет. Данные не продаются и не передаются третьим лицам.
+Фото чеков распознаются прямо на телефоне и никуда не отправляются.
+Аккаунт и данные можно удалить в самом приложении.</p>
+</div>
+
+<h2>Какие данные мы храним</h2>
+<ul>
+  <li><b>Аккаунт Google</b>: имя, email и фото профиля. Нужны для входа и чтобы участники бюджета видели, кто внёс трату.</li>
+  <li><b>Данные бюджета</b>: операции (сумма, валюта, дата, категория, комментарий, теги, автор),
+      категории и лимиты, регулярные платежи, участники и приглашения.</li>
+  <li><b>Чеки</b>: распознанные позиции (название, количество, цена), магазин, дата и сумма.
+      Само фото чека не сохраняется и не покидает телефон.</li>
+  <li><b>Запомненные соответствия</b>: «название товара → категория», чтобы в следующий раз подставить категорию самому.</li>
+</ul>
+<p>Эти данные хранятся в Google Firebase (Cloud Firestore, серверы в Европе, регион europe-central2)
+и передаются только по зашифрованному соединению. Правила доступа устроены так, что бюджет видят только его участники.</p>
+
+<h2>Что остаётся только на телефоне</h2>
+<ul>
+  <li>Тема, первый день недели, время напоминаний.</li>
+  <li>Код-пароль: хранится не сам код, а его хеш с солью. Вход по отпечатку или лицу проверяет сам телефон.</li>
+  <li>Фото чеков и их распознавание. Сканер документов Google ML Kit и распознавание текста работают на устройстве.</li>
+</ul>
+
+<h2>Внешние сервисы</h2>
+<ul>
+  <li><b>Google Firebase</b> (Authentication, Cloud Firestore, Cloud Functions): вход, хранение и синхронизация бюджета.
+      <a href="https://firebase.google.com/support/privacy">Политика Firebase</a>.</li>
+  <li><b>Национальный банк Республики Беларусь</b> (api.nbrb.by): курсы валют. Отправляются только код валюты и дата.</li>
+  <li><b>Open Food Facts и Open Products Facts</b>: название товара по штрихкоду из чека. Отправляется только штрихкод.</li>
+</ul>
+<p>Рекламных сетей, аналитики и систем отслеживания в приложении нет.</p>
+
+<h2>Кто видит ваши данные</h2>
+<p>Только участники вашего бюджета, которых вы пригласили сами. Роль «наблюдатель» может только смотреть.
+Разработчик не просматривает данные пользователей и не передаёт их третьим лицам, кроме случаев, прямо предусмотренных законом.</p>
+
+<h2 id="delete">Удаление аккаунта и данных</h2>
+<p>В приложении: <b>Настройки → Удалить аккаунт</b>. После повторного входа через Google сразу удаляются:</p>
+<ul>
+  <li>профиль и сам аккаунт в приложении;</li>
+  <li>бюджеты, где вы единственный участник, со всеми операциями, чеками и категориями.</li>
+</ul>
+<p>Из общих бюджетов вы выходите. Если вы были владельцем, бюджет переходит другому участнику.
+Траты, которые вы вносили в общий бюджет, остаются у семьи: это и их данные.</p>
+<p>Если приложения уже нет на телефоне, напишите на <a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a>
+с того email, которым входили, и мы удалим аккаунт и данные в течение 30 дней.</p>
+<p>Данные на телефоне удаляются вместе с приложением.</p>
+
+<h2>Дети</h2>
+<p>Приложение не предназначено для детей младше 13 лет, и мы сознательно не собираем их данные.</p>
+
+<h2>Изменения</h2>
+<p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+
+<h2>Контакты</h2>
+<p><a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a></p>
+
+<hr>
+
+<h1 lang="en">Privacy Policy — “Finansy” (family budget)</h1>
+<p class="muted" lang="en">Effective December 11, 2026.</p>
+<div lang="en">
+<p>No ads, no analytics, no sale or sharing of data. Receipt photos are recognised on the device and never uploaded.</p>
+<ul>
+  <li><b>Stored in Google Firebase (Cloud Firestore, europe-central2):</b> your Google name, email and profile photo;
+      budget data (expenses, categories, limits, recurring payments, members, invites);
+      recognised receipt items, shop, date and total; learned “item → category” matches.
+      Only members of a budget can access it.</li>
+  <li><b>Kept on the device only:</b> app preferences, passcode (salted hash), receipt photos.</li>
+  <li><b>Third parties:</b> Firebase (sign-in, storage, sync); National Bank of Belarus API (currency code and date only);
+      Open Food Facts / Open Products Facts (barcode only).</li>
+</ul>
+<p id="delete-en"><b>Account deletion:</b> Settings → Delete account. Your profile, account and budgets where you are the only member
+are deleted immediately. You leave shared budgets; if you owned one, ownership passes to another member, and expenses you added stay with the family.
+Without the app, email <a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a> from the address you signed in with; we will delete your data within 30 days.</p>
+<p>Not intended for children under 13. Contact: <a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a></p>
+</div>
+
+</body>
+</html>
