@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Финансы — политика конфиденциальности</title>
+<title>Family Budget: Money Manager («Финансы»): политика конфиденциальности</title>
 <style>
   :root { color-scheme: light dark; --accent: #2f8f93; }
   body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -21,13 +21,14 @@
 <body>
 
 <h1>Политика конфиденциальности приложения «Финансы»</h1>
-<p class="muted">Семейный бюджет для Android. Действует с 11 декабря 2026 года.</p>
+<p class="muted">В Google Play: <b>Family Budget: Money Manager</b>. Семейный бюджет для Android. Разработчик: Game Structures.</p>
 
 <p>«Финансы» — приложение для учёта расходов, которое можно вести вдвоём или всей семьёй.
 Здесь написано, какие данные приложение хранит, куда они отправляются и как их удалить.</p>
 
 <div class="box">
-<p><b>Коротко.</b> Рекламы и аналитики нет. Данные не продаются и не передаются третьим лицам.
+<p><b>Коротко.</b> Рекламы нет. Данные не продаются и не передаются третьим лицам.
+Анонимная статистика использования не содержит сумм, названий и местоположения и отключается в настройках.
 Фото чеков распознаются прямо на телефоне и никуда не отправляются.
 Аккаунт и данные можно удалить в самом приложении.</p>
 </div>
@@ -41,24 +42,26 @@
       Само фото чека не сохраняется и не покидает телефон.</li>
   <li><b>Запомненные соответствия</b>: «название товара → категория», чтобы в следующий раз подставить категорию самому.</li>
 </ul>
-<p>Эти данные хранятся в Google Firebase (Cloud Firestore, серверы в Европе, регион europe-central2)
+<p>Эти данные хранятся в облачном хранилище с серверами в Европе
 и передаются только по зашифрованному соединению. Правила доступа устроены так, что бюджет видят только его участники.</p>
 
 <h2>Что остаётся только на телефоне</h2>
 <ul>
   <li>Тема, первый день недели, время напоминаний.</li>
   <li>Код-пароль: хранится не сам код, а его хеш с солью. Вход по отпечатку или лицу проверяет сам телефон.</li>
-  <li>Фото чеков и их распознавание. Сканер документов Google ML Kit и распознавание текста работают на устройстве.</li>
+  <li>Фото чеков и их распознавание. Сканер документов и распознавание текста работают на устройстве.</li>
 </ul>
 
 <h2>Внешние сервисы</h2>
 <ul>
-  <li><b>Google Firebase</b> (Authentication, Cloud Firestore, Cloud Functions): вход, хранение и синхронизация бюджета.
-      <a href="https://firebase.google.com/support/privacy">Политика Firebase</a>.</li>
-  <li><b>Национальный банк Республики Беларусь</b> (api.nbrb.by): курсы валют. Отправляются только код валюты и дата.</li>
-  <li><b>Open Food Facts и Open Products Facts</b>: название товара по штрихкоду из чека. Отправляется только штрихкод.</li>
+  <li><b>Облачная платформа</b>: вход через аккаунт Google, хранение и синхронизация бюджета, уведомления о тратах семьи.
+      Для уведомлений хранится технический адрес телефона; в самом уведомлении — только имя участника и сумма.</li>
+  <li><b>Курсы валют</b>: открытый источник официальных курсов. Отправляются только код валюты и дата.</li>
+  <li><b>Открытые базы товаров</b>: название товара по штрихкоду из чека. Отправляется только штрихкод.</li>
+  <li><b>Сервисы для сбора статистики и аналитики</b>: обезличенные данные о том, как используется приложение, и сбои.
+      Суммы, названия, категории, комментарии и местоположение не передаются. Отключается: <b>Настройки → Безопасность → Анонимная статистика</b>.</li>
 </ul>
-<p>Рекламных сетей, аналитики и систем отслеживания в приложении нет.</p>
+<p>Рекламных сетей в приложении нет.</p>
 
 <h2>Кто видит ваши данные</h2>
 <p>Только участники вашего бюджета, которых вы пригласили сами. Роль «наблюдатель» может только смотреть.
@@ -80,29 +83,35 @@
 <p>Приложение не предназначено для детей младше 13 лет, и мы сознательно не собираем их данные.</p>
 
 <h2>Изменения</h2>
-<p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+<p>Если политика изменится, новая версия появится на этой странице.</p>
 
 <h2>Контакты</h2>
 <p><a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a></p>
 
 <hr>
 
-<h1 lang="en">Privacy Policy — “Finansy” (family budget)</h1>
-<p class="muted" lang="en">Effective December 11, 2026.</p>
+<h1 lang="en">Privacy Policy: Family Budget: Money Manager</h1>
+<p class="muted" lang="en">Android app by Game Structures. On the home screen the app is labelled “Finansy”.</p>
 <div lang="en">
-<p>No ads, no analytics, no sale or sharing of data. Receipt photos are recognised on the device and never uploaded.</p>
+<p>No ads, no sale or sharing of data. Anonymous usage statistics contain no amounts, names or location and can be turned off in settings. Receipt photos are recognised on the device and never uploaded.</p>
 <ul>
-  <li><b>Stored in Google Firebase (Cloud Firestore, europe-central2):</b> your Google name, email and profile photo;
+  <li><b>Stored in cloud storage (servers in Europe):</b> your Google name, email and profile photo;
       budget data (expenses, categories, limits, recurring payments, members, invites);
       recognised receipt items, shop, date and total; learned “item → category” matches.
       Only members of a budget can access it.</li>
   <li><b>Kept on the device only:</b> app preferences, passcode (salted hash), receipt photos.</li>
-  <li><b>Third parties:</b> Firebase (sign-in, storage, sync); National Bank of Belarus API (currency code and date only);
-      Open Food Facts / Open Products Facts (barcode only).</li>
+  <li><b>Third parties:</b> a cloud platform (sign-in, storage, sync, family notifications: device push address; a notification carries only a member name and amount);
+      an official exchange-rate source (currency code and date only); open product databases (barcode only);
+      statistics and analytics services (anonymised app usage and crashes; no amounts, names, categories, comments or location; Settings → Security → Anonymous statistics).</li>
 </ul>
-<p id="delete-en"><b>Account deletion:</b> Settings → Delete account. Your profile, account and budgets where you are the only member
-are deleted immediately. You leave shared budgets; if you owned one, ownership passes to another member, and expenses you added stay with the family.
-Without the app, email <a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a> from the address you signed in with; we will delete your data within 30 days.</p>
+<h2 id="delete-en">Delete your Family Budget account and data</h2>
+<ol>
+  <li>Open the app and go to <b>Settings → Delete account</b>.</li>
+  <li>Sign in with Google again to confirm.</li>
+</ol>
+<p><b>Deleted immediately:</b> your profile, your account and budgets where you are the only member, with all their expenses, receipts and categories.
+<b>Kept:</b> in shared budgets you leave the family; if you owned one, ownership passes to another member, and expenses you added stay with the family, because they are shared data.</p>
+<p>No longer have the app? Email <a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a> from the address you signed in with, and we will delete your account and data within 30 days.</p>
 <p>Not intended for children under 13. Contact: <a href="mailto:seominskg@gmail.com">seominskg@gmail.com</a></p>
 </div>
 
